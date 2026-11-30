@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Statewide and county-level Maryland governor election results.">
+    <title>Maryland Governor Election Results</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <p class="eyebrow">Maryland · Election results</p>
+        <h1>Maryland Governor</h1>
+        <p class="intro">Statewide totals and vote share, with county results by selection.</p>
+      </header>
+
+      <p id="status" class="status" role="status" aria-live="polite">Loading results…</p>
+
+      <section id="results" hidden>
+        <section class="panel" aria-labelledby="statewide-heading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">All jurisdictions</p>
+              <h2 id="statewide-heading">Statewide totals</h2>
+            </div>
+            <p class="total-votes"><span id="statewide-total">—</span> votes</p>
+          </div>
+          <div id="statewide-winner" class="winner-summary" aria-live="polite"></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Candidate</th>
+                  <th scope="col">Votes</th>
+                  <th scope="col">Percentage</th>
+                </tr>
+              </thead>
+              <tbody id="statewide-results"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel county-panel" aria-labelledby="county-heading">
+          <div class="section-heading county-heading">
+            <div>
+              <p class="eyebrow">Explore local results</p>
+              <h2 id="county-heading">County results</h2>
+            </div>
+            <div class="county-picker">
+              <label for="county-select">Select a county</label>
+              <select id="county-select" name="county">
+                <option value="">Choose a county</option>
+              </select>
+            </div>
+          </div>
+          <div id="county-results" class="county-results" aria-live="polite">
+            <p class="empty-state">Choose a county to see its candidate percentages.</p>
+          </div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
